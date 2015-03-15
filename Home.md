@@ -1,3 +1,5 @@
+# Middleman Base Template
+
 Clone **middleman-base** into: `~/.middleman/middleman-base`:
 
 ```sh
